@@ -47,7 +47,8 @@ September 2025 to July 2027 (ongoing)<br />
 Coursework: Computer Vision and Sensor Fusion, Hardware Accelerators for AI, Autonomous Systems Architecture, Aerial Robotics and Multi-Robot Systems
 
 **Bachelor's in Computer Science and Engineering** · BRAC University, Dhaka<br />
-January 2019 to March 2023 · CGPA 3.6
+January 2019 to March 2023 <br />
+Coursework: Object Oriented Programming, Data Structures & Algorithm, Introduction to Robotics, Artificial Intelligence
 
 ## GitHub Activity
 
