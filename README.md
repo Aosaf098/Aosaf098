@@ -1,57 +1,49 @@
-<h1 align="left">Hey 👋 This is Md. Aosaf Ibad Chowdhury</h1>
+<img src="./header.svg" width="100%" alt="Hey, I'm Md. Aosaf Ibad Chowdhury" />
 
-# 📊 GitHub Stats:
+I build full-stack web apps with **React** and **Node.js**, and work with **Python** in Jupyter notebooks.
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Aosaf098&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<!-- PROJECTS: fill in the capitals, then delete this line and the "END PROJECTS" line to show the section.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Aosaf098/REPO-ONE">PROJECT ONE</a></h3>
+      <p>WHAT IT DOES AND WHO IT IS FOR, IN ONE SENTENCE.</p>
+      <p><code>React</code> <code>Firebase</code></p>
+      <a href="LIVE-LINK">Live demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Aosaf098/REPO-TWO">PROJECT TWO</a></h3>
+      <p>WHAT IT DOES AND WHO IT IS FOR, IN ONE SENTENCE.</p>
+      <p><code>Node.js</code> <code>MongoDB</code></p>
+      <a href="LIVE-LINK">Live demo</a>
+    </td>
+  </tr>
+</table>
 
-###
+END PROJECTS -->
 
-<h2 align="left">Tech Stack</h2>
-
-###
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=express" height="40" alt="express logo"  />
-</div>
-
-
-
-
-###
-
-<h2 align="left">Socials</h2>
-
-###
-<div align="center">
-  <a href="https://www.linkedin.com/in/aosaf-ibad-chowdhury-a01758290/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-</div>
-
-###
-
-
-
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Front end</h3>
+      <img src="https://skillicons.dev/icons?i=react,js,tailwind,bootstrap,html,css&perline=6" alt="React, JavaScript, Tailwind CSS, Bootstrap, HTML, CSS" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>Back end and data</h3>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,firebase,py&perline=6" alt="Node.js, Express, MongoDB, Firebase, Python" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Languages in my repos</h3>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aosaf098&layout=compact&hide_title=true&hide_border=true&bg_color=161B22&text_color=F0F6FC" alt="Most used languages across my GitHub repositories" />
+    </td>
+    <td width="50%" valign="top">
+      <h3>Get in touch</h3>
+      <p>The best place to reach me is LinkedIn.</p>
+      <a href="https://www.linkedin.com/in/aosaf-ibad-chowdhury-a01758290/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-5EEAD4?style=for-the-badge" alt="Connect on LinkedIn" /></a>
+      <p><a href="https://github.com/Aosaf098?tab=repositories">See all my repositories</a></p>
+    </td>
+  </tr>
+</table>
