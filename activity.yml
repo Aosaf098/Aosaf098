@@ -25,6 +25,7 @@ jobs:
         run: |
           import datetime, json, os, urllib.request
 
+          DAYS_SHOWN = 92  # about three months
           LEVELS = ["NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE"]
           SANS = "font-family=\"'Segoe UI',-apple-system,Helvetica,Arial,sans-serif\""
           STYLE = """
@@ -63,7 +64,8 @@ jobs:
                      '<path d="M0 118Q160 70 340 112T700 100T1200 92V190H0Z" fill="#7FB3B4"/>',
                      '<path d="M0 136Q220 96 470 130T900 122T1200 116V200H0Z" fill="#6BA68C"/>',
                      '<path d="M0 150Q300 128 600 146T1200 142V410H0Z" fill="url(#field)"/>']
-              x0, dx, y0, dy = 74, 20.6, 188, 28
+              x0, y0, dy = 100, 192, 28
+              dx = 1040 / max(1, len(weeks) - 1)
               for r in range(7):
                   y = y0 + r * dy
                   out.append(f'<path d="M58 {y + 3}H1164" stroke="#3B7238" stroke-opacity=".28" stroke-width="7" stroke-linecap="round"/>')
@@ -72,18 +74,13 @@ jobs:
                           if weekday != r:
                               continue
                           sway = f' class="sway" style="animation-delay:-{c % 9 * 0.6:.1f}s"' if level > 1 else ""
-                          out.append(f'<g transform="translate({x0 + c * dx:.1f} {y})"><use href="#p{level}"{sway}/></g>')
+                          out.append(f'<g transform="translate({x0 + c * dx:.1f} {y})"><g transform="scale(1.4)"><use href="#p{level}"{sway}/></g></g>')
               for r, name in ((1, "Mon"), (3, "Wed"), (5, "Fri")):
                   out.append(f'<text {SANS} x="16" y="{y0 + r * dy + 5}" font-size="15" font-weight="600" fill="#1F4A26">{name}</text>')
               out.append('<rect y="376" width="1200" height="144" fill="#121F28"/>')
-              last, last_x = None, -99
               for c, week in enumerate(weeks):
-                  month, x = week[0][0][5:7], x0 + c * dx
-                  if month != last and x - last_x > 45 and x < 1140:
-                      label = datetime.date.fromisoformat(week[0][0]).strftime("%b")
-                      out.append(f'<text {SANS} x="{x - 6:.0f}" y="400" font-size="16" fill="#9DB2BC">{label}</text>')
-                      last_x = x
-                  last = month
+                  day = datetime.date.fromisoformat(week[0][0])
+                  out.append(f'<text {SANS} x="{x0 + c * dx:.0f}" y="401" font-size="15" text-anchor="middle" fill="#9DB2BC">{day.day} {day:%b}</text>')
               for i, (value, label) in enumerate(stats):
                   x = 60 + i * 215
                   out.append(f'<text {SANS} x="{x}" y="462" font-size="38" font-weight="700" fill="#A9DB7A">{value}</text>'
@@ -97,19 +94,21 @@ jobs:
 
 
           def summarise(days):
-              counts = [n for _, n in days]
+              """days: a full year of (date, count). Totals cover the days shown; the current streak may reach further back."""
+              counts = [n for _, n in days[-DAYS_SHOWN:]]
               longest = run = 0
               for n in counts:
                   run = run + 1 if n else 0
                   longest = max(longest, run)
-              recent = counts[:-1] if counts and counts[-1] == 0 else counts  # today may not be over yet
+              year = [n for _, n in days]
+              recent = year[:-1] if year and year[-1] == 0 else year  # today may not be over yet
               current = 0
               for n in reversed(recent):
                   if not n:
                       break
                   current += 1
-              return [(f"{sum(counts):,}", "contributions, past year"), (current, "day current streak"),
-                      (longest, "day longest streak"), (max(counts, default=0), "on the busiest day")]
+              return [(f"{sum(counts):,}", "contributions, 3 months"), (current, "day current streak"),
+                      (max(longest, current), "day longest streak"), (max(counts, default=0), "on the busiest day")]
 
 
           def fetch(user, token):
@@ -129,6 +128,8 @@ jobs:
               raw = fetch(os.environ["GH_USER"], os.environ["GH_TOKEN"])
               weeks = [[(d["date"], d["weekday"], LEVELS.index(d["contributionLevel"])) for d in w["contributionDays"]] for w in raw]
               days = [(d["date"], d["contributionCount"]) for w in raw for d in w["contributionDays"]]
+              first = days[-DAYS_SHOWN:][0][0]
+              weeks = [shown for w in weeks if (shown := [d for d in w if d[0] >= first])]
               with open("activity.svg", "w", encoding="utf-8") as f:
                   f.write(render(weeks, summarise(days)))
 
