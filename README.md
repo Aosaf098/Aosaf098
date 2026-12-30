@@ -53,4 +53,4 @@ January 2019 to March 2023 · CGPA 3.6
 
 Every day I contribute, something grows in this meadow. The busier the day, the bigger the bloom.
 
-<img src="./activity.svg" width="100%" alt="A meadow showing my GitHub contributions over the past year, patrolled by a small drone" />
+<img src="./activity.svg" width="100%" alt="A meadow showing my GitHub contributions over the last three months, patrolled by a small drone" />
