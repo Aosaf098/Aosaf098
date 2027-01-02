@@ -95,7 +95,6 @@
 <g transform="translate(1060.0 304)"><g transform="scale(1.4)"><use href="#p2" class="sway" style="animation-delay:-1.8s"/></g></g>
 <g transform="translate(1140.0 304)"><g transform="scale(1.4)"><use href="#p0"/></g></g>
 <path d="M58 335H1164" stroke="#3B7238" stroke-opacity=".28" stroke-width="7" stroke-linecap="round"/>
-<g transform="translate(100.0 332)"><g transform="scale(1.4)"><use href="#p0"/></g></g>
 <g transform="translate(180.0 332)"><g transform="scale(1.4)"><use href="#p0"/></g></g>
 <g transform="translate(260.0 332)"><g transform="scale(1.4)"><use href="#p0"/></g></g>
 <g transform="translate(340.0 332)"><g transform="scale(1.4)"><use href="#p0"/></g></g>
@@ -123,11 +122,12 @@
 <g transform="translate(900.0 360)"><g transform="scale(1.4)"><use href="#p0"/></g></g>
 <g transform="translate(980.0 360)"><g transform="scale(1.4)"><use href="#p0"/></g></g>
 <g transform="translate(1060.0 360)"><g transform="scale(1.4)"><use href="#p0"/></g></g>
+<g transform="translate(1140.0 360)"><g transform="scale(1.4)"><use href="#p0"/></g></g>
 <text font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" x="16" y="225" font-size="15" font-weight="600" fill="#1F4A26">Mon</text>
 <text font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" x="16" y="281" font-size="15" font-weight="600" fill="#1F4A26">Wed</text>
 <text font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" x="16" y="337" font-size="15" font-weight="600" fill="#1F4A26">Fri</text>
 <rect y="376" width="1200" height="144" fill="#121F28"/>
-<text font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" x="100" y="401" font-size="15" text-anchor="middle" fill="#9DB2BC">2 Oct</text>
+<text font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" x="100" y="401" font-size="15" text-anchor="middle" fill="#9DB2BC">3 Oct</text>
 <text font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" x="180" y="401" font-size="15" text-anchor="middle" fill="#9DB2BC">4 Oct</text>
 <text font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" x="260" y="401" font-size="15" text-anchor="middle" fill="#9DB2BC">11 Oct</text>
 <text font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" x="340" y="401" font-size="15" text-anchor="middle" fill="#9DB2BC">18 Oct</text>
